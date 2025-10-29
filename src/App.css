@@ -1,0 +1,21 @@
+@import "tailwindcss";
+
+.App {
+  text-align: center;
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+  width: 100vw;
+  height: 100vh;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.todoList {
+  flex: 70%;
+  width: 100%;
+}
+
+.header {
+  width: 100vw;
+  padding-bottom: 30px;
+}

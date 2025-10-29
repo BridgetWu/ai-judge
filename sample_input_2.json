@@ -1,0 +1,90 @@
+[
+  {
+    "id": "sub_1",
+    "queueId": "queue_1",
+    "labelingTaskId": "task_1",
+    "createdAt": 1690000000000,
+    "questions": [
+      {
+        "rev": 1,
+        "data": {
+          "id": "q_template_1",
+          "questionType": "single_choice_with_reasoning",
+          "questionText": "Is the sky blue?"
+        }
+      }
+    ],
+    "answers": {
+      "q_template_1": {
+        "choice": "yes",
+        "reasoning": "Observed on a clear day."
+      }
+    }
+  },
+  {
+    "id": "sub_2",
+    "queueId": "queue_1",
+    "labelingTaskId": "task_2",
+    "createdAt": 1690000100000,
+    "questions": [
+      {
+        "rev": 1,
+        "data": {
+          "id": "q_template_2",
+          "questionType": "single_choice_with_reasoning",
+          "questionText": "Is grass green?"
+        }
+      }
+    ],
+    "answers": {
+      "q_template_2": {
+        "choice": "yes",
+        "reasoning": "Because chlorophyll reflects green light."
+      }
+    }
+  },
+  {
+    "id": "sub_3",
+    "queueId": "queue_2",
+    "labelingTaskId": "task_3",
+    "createdAt": 1690000200000,
+    "questions": [
+      {
+        "rev": 1,
+        "data": {
+          "id": "q_template_3",
+          "questionType": "single_choice_with_reasoning",
+          "questionText": "Can penguins fly?"
+        }
+      }
+    ],
+    "answers": {
+      "q_template_3": {
+        "choice": "no",
+        "reasoning": "They are flightless birds adapted to swimming."
+      }
+    }
+  },
+  {
+    "id": "sub_4",
+    "queueId": "queue_2",
+    "labelingTaskId": "task_4",
+    "createdAt": 1690000300000,
+    "questions": [
+      {
+        "rev": 1,
+        "data": {
+          "id": "q_template_4",
+          "questionType": "single_choice_with_reasoning",
+          "questionText": "Is fire hot?"
+        }
+      }
+    ],
+    "answers": {
+      "q_template_4": {
+        "choice": "yes",
+        "reasoning": "It releases thermal energy during combustion."
+      }
+    }
+  }
+]
